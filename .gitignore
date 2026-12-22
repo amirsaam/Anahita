@@ -69,6 +69,7 @@ web_modules/
 .env
 .env.*
 !.env.example
+!.env.template
 
 # parcel-bundler cache (https://parceljs.org/)
 .cache
@@ -130,6 +131,7 @@ dist
 
 # pnpm
 .pnpm-store
+pnpm-debug.log*
 
 # yarn v3
 .pnp.*
@@ -155,3 +157,22 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# IDEs
+.idea/
+
+# Operating System
+.DS_Store
+.DS_Store?
+Thumbs.db
+Desktop.ini
+
+# Medusa generated files
+**/.medusa/
+
+# Storybook generated output
+**/storybook-static/
+
+# Test results
+playwright-report/
+test-results/
